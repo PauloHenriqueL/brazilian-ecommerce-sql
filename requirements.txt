@@ -1,0 +1,6 @@
+kagglehub[pandas-datasets]==1.0.1
+kagglesdk==0.1.23
+pandas>=3.0
+numpy>=2.4
+requests>=2.33
+tqdm>=4.0

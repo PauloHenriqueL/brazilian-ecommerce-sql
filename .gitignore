@@ -1,0 +1,13 @@
+# Ambientes Virtuais
+.venv/
+venv/
+env/
+
+# Arquivos de Dados (Ignoramos para não estourar o limite do GitHub)
+dados_olist/
+*.csv
+
+# Arquivos temporários do Python e Cache
+__pycache__/
+*.pyc
+.DS_Store
